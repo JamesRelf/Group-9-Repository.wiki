@@ -1,5 +1,3 @@
-# Plan for Programmers
+# Gantt Chart
 
-# Plan for Artist
-
-# Plan for Designer
+# Trello Board
