@@ -104,7 +104,7 @@
 * Button
 * Text
 * Graphics
-## Mechanics:
+# Mechanics:
 * Score System:
 * Quality of Item
 * Timer
