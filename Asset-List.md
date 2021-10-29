@@ -56,6 +56,17 @@
 * Stealing an item
 * Holding an item
 * Picking up an item
+#Sound Effects:
+* Break or crack:	
+* * Glass
+* * Plastic
+* * Wood
+* Foot Steps	
+* Cash Sound, 'Katching'	
+* Grunt/Whimper when hit	
+* Hitting	
+* Chatter	
+* Correct/incorrect item	
 
 
 
