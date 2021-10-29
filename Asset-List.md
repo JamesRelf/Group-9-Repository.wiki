@@ -67,23 +67,23 @@
 * Hitting	
 * Chatter	
 * Correct/incorrect item	
-#Music:
+# Music:
 * Cozy Store Music
 * Player winning the game
 * Player loosing the game
-#Textures:
+# Textures:
 * Plastic (obtainable items)
 * Glass (screen, window)
 * Tile or Carpet (floor)
 * Metal (Shelves)
 * Paint (walls)
 * Concrete (walls/ceiling)
-#Visual Effects:
+# Visual Effects:
 * Lighting	
 * Shadows	
 * Shine	
 * Correct items have a shiny outline	
-#User Interface:
+# User Interface:
 ## Main Menu:
 * Buttons
 * Graphics
