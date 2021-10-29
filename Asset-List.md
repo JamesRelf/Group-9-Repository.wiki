@@ -39,6 +39,23 @@
 ## Characters:
 * Generic NPC
 * Player
+# Animations:
+## Player:
+* Holding an item
+* Breaking an item
+* Hitting
+* Falling
+* Picking up an item
+* Buying an item
+* Stealing an item
+## NPC:
+* Walking
+* Running
+* Hitting
+* Falling
+* Stealing an item
+* Holding an item
+* Picking up an item
 
 
 
