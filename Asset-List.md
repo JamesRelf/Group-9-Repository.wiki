@@ -56,7 +56,7 @@
 * Stealing an item
 * Holding an item
 * Picking up an item
-#Sound Effects:
+# Sound Effects:
 * Break or crack:	
 * * Glass
 * * Plastic
@@ -67,6 +67,73 @@
 * Hitting	
 * Chatter	
 * Correct/incorrect item	
+#Music:
+* Cozy Store Music
+* Player winning the game
+* Player loosing the game
+#Textures:
+* Plastic (obtainable items)
+* Glass (screen, window)
+* Tile or Carpet (floor)
+* Metal (Shelves)
+* Paint (walls)
+* Concrete (walls/ceiling)
+#Visual Effects:
+* Lighting	
+* Shadows	
+* Shine	
+* Correct items have a shiny outline	
+#User Interface:
+## Main Menu:
+* Buttons
+* Graphics
+* Text
+* Background
+## In game:
+* Shopping List
+* Health Bar
+* Energy Bar
+* Cash
+* Items aquired
+* Timer
+## Pause Menu:
+* Button
+* Text
+* Graphics
+## Winning/Loosing Message:
+* Button
+* Text
+* Graphics
+## Mechanics:
+* Score System:
+* Quality of Item
+* Timer
+* Money
+* Comb of items
+## NPC AI:
+* Walking/Idle
+* Reacting to Player
+* Attacking Player
+* Reacting to Being Attacked
+* Chase/Escape from Player
+## End/Pause Game:
+* Winnning
+* Loosing
+* Exit
+## Player:
+* Character Controller
+* Player pickup
+* Health
+* Fighting
+* Inventory system
+* Energy
+* Momentum
+
+
+
+
+
+
 
 
 
