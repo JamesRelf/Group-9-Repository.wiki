@@ -1,4 +1,4 @@
-# Models
+# Models:
 ## Study:
 * Desktop PC
 * Phone
