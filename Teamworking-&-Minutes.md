@@ -47,3 +47,29 @@ Finish Gantt chart.
 Make Storyboard.
 3.	Finish Trello board
 4.	Complete conceptual design document.
+
+
+
+# Minutes 29/10/21
+ “Group 9 “
+Minutes
+
+Date, time:	29/10/2021, 13:00 – 15:00 
+Location:	KW102
+	
+Participants:	Alexandra Mazumel
+Benjamin Nwagwu
+Rohit Shake
+James Relf
+…
+
+
+
+Meeting Items
+Item	Topic
+1.
+Finish Gantt chart
+2.
+Complete requirements specification
+3.	Finish all tasks before prototyping
+
