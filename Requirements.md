@@ -1,6 +1,6 @@
 # Requirements
 
-List of Requirements
+### List of Requirements
 Please list below your functional and non-functional requirements. You must also prioritise those using the MoSCoW technique. You may refer to the lecture notes for a reminder of the different types of requirements and the above prioritisation technique. 
 
 ## Functional Requirements	Priority (MoSCoW)
@@ -29,7 +29,7 @@ Please list below your functional and non-functional requirements. You must also
 22.	Multiplayer	W
 23.	Momentum	C
 24.	Save system	S
-25.		
+		
 ###  Security	
 Player can only access the game	M
 Save system	S
@@ -50,10 +50,8 @@ Save system	S
 13. VFX	M
 14. Animation 	M
 15. Colours: RGBA, colour psychology/combinations	M
-16. Fonts: Helvetica, Currys Sans	M
-17	
+16. Fonts: Helvetica, Currys Sans	M	
 	
-
 ## Non-Functional Requirements	Priority (MoSCoW)
 ### Performance	
 1.  Windows 10	M
@@ -66,6 +64,3 @@ Save system	S
 9. Post-processing	C
 10. VR	W
  	
-
-
-
