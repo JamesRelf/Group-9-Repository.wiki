@@ -13,4 +13,14 @@ Skeuomorphism – The design of the store layout and the products will be closel
 GUI – The game menus will contain buttons, panels, text and textures. The menu screen in-game will represent the website of the shop that’s in the game. 
 Multimedia – There will be images that accompany the information panels and tutorials. Images will also be used to represent parts of the store for visual aid and clarity.
 # References
+ Mceleny, C., 2015. Christmas Shopper Simulator Black Friday. [image] Available at: <https://www.campaignlive.co.uk/article/game-resurrects-social-media-hit-christmas-shopping-simulator-black-friday/1374032> [Accessed 22 October 2021].
+
+intechnologySmartCities. n.d. 5 Reasons Behind the Decline of the UK High Street | IntechnologyWiFi. [online] Available at: <https://www.intechnologysmartcities.com/blog/5-reasons-behind-the-decline-of-the-uk-high-street/> [Accessed 24 October 2021].
+
+Butler, S., 2021. Great Britain's high streets lost more than 17,500 chain store outlets in 2020. [online] The Guardian. Available at: <https://www.theguardian.com/business/2021/mar/14/great-britain-high-streets-lost-more-than-17500-chain-stores-in-2020-covid> [Accessed 22 October 2021].
+
+2014. Christmas Shopper Simulator. Beckemham: Freak Storm Games [Accessed 22 October 2021].
+
+n.d. Market Shopping Simulator. [image] Available at: <https://www.yogames.cc/game/market-shopping-simulator> [Accessed 22 October 2021].
+
 
