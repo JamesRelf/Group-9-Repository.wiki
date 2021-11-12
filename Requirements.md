@@ -31,8 +31,8 @@ Please list below your functional and non-functional requirements. You must also
 24.	Save system	S
 		
 ###  Security	
-Player can only access the game	M
-Save system	S
+1. Player can only access the game	M
+2. Save system	S
 	
 ### User Interface	
 1. Difficulty slider	S
