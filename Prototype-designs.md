@@ -7,3 +7,4 @@
 # Designer's Work
 
 # Programmer's Work
+![Dependencies](https://github.com/JamesRelf/Group-9-Repository/blob/main/Retry.jpeg)
