@@ -73,3 +73,25 @@ Finish Gantt chart
 Complete requirements specification
 3.	Finish all tasks before prototyping
 
+
+# Minutes 12/10/21
+ “Group 9 “
+Minutes
+
+Date, time:	29/10/2021, 13:00 – 15:00 
+Location:	KW102
+	
+Participants:	Alexandra Mazumel
+Benjamin Nwagwu
+Rohit Shake
+James Relf
+…
+
+
+
+Meeting Items
+Item	Topic
+1. Start prototyping UI and menus.
+2. Start prototyping for game scripts.
+
+
