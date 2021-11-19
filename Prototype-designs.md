@@ -5,6 +5,6 @@
 
 
 # Designer's Work
-
+ ![](https://github.com/JamesRelf/Group-9-Repository/blob/main/Title%20Screen.png)
 # Programmer's Work
 ![Dependencies](https://github.com/JamesRelf/Group-9-Repository/blob/main/Retry.jpeg)
