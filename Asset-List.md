@@ -36,6 +36,7 @@
 * Cash Machine
 * Stand
 * Basket
+* Cash Register
 ## Characters:
 * Generic NPC
 * Player
