@@ -78,7 +78,7 @@ Complete requirements specification
  “Group 9 “
 Minutes
 
-Date, time:	29/10/2021, 13:00 – 15:00 
+Date, time:	12/11/2021, 13:00 – 15:00 
 Location:	KW102
 	
 Participants:	Alexandra Mazumel
@@ -93,5 +93,26 @@ Meeting Items
 Item	Topic
 1. Start prototyping UI and menus.
 2. Start prototyping for game scripts.
+
+
+# Minutes 19/10/21
+ “Group 9 “
+Minutes
+
+Date, time:	19/11/2021, 13:00 – 15:00 
+Location:	KW102
+	
+Participants:	Alexandra Mazumel
+Benjamin Nwagwu
+Rohit Shake
+James Relf
+…
+
+
+
+Meeting Items
+Item	Topic
+1. Complete prototype of the product
+2. Complete individual heuristics evaluation
 
 
