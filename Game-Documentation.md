@@ -31,30 +31,30 @@ Sprint Review - Report on what has been done and how:
 
 The sprint review was held on <28/01/2022> and attended by <James, Alex, Benjamin, Rohit>. 
 
-<First Output>
+### <First Output>
 Trello boards were updated with all tasks for individual group members being assigned as well as due dates for said tasks.
 
-<Second Output> 
+### <Second Output> 
 A Gantt chart was made based upon the updated Trello boards.
 
-<Third Output>
+### <Third Output>
 The project was decided to be set in a shopping centre, as well as being made using GitHub instead of Unity Teams.
 Target audience was not yet agreed upon.
 
-<Fourth Output>
+### <Fourth Output>
 Level was blocked out and the idea of a multi-story shopping complex to aid the block out, was used.
 
-<Fifth Output>
+### <Fifth Output>
 Character creation was
 
-<Sixth Output>
+### <Sixth Output>
 A character controller was made and is ready to be expanded upon for future tasks.
 
 
-<Seventh Output>
+### <Seventh Output>
 Completed
 
-<Eight Output>
+### <Eight Output>
 UI Manager script was created and is ready to be used for when the UI is implemented into the game.
 
 
