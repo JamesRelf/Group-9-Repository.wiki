@@ -49,7 +49,6 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 ***
 
-# Sprint Report - 04/03/2022
 
 # Sprint Report - 04/03/2022
 ***
