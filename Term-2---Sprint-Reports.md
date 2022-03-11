@@ -83,7 +83,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 1. **James**
 
-> 
+> James has completed in-game AI
 
 2. **Ben**
 
@@ -91,10 +91,10 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 3. **Alex** 
 
-> 
+> Alex has submitted all the textures to group project and just needs to acquire MoCap data from Mixamo
 
 4. **Rohit** 
 
-> 
+> Rohit has sorted out the shopping list and cashier mechanics 
 
 ***
