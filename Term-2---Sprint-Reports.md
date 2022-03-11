@@ -83,11 +83,11 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 1. **James**
 
-> James has completed in-game AI
+> James has completed in-game AI and still needs to refine the game's inventory and update it's product info
 
 2. **Ben**
 
-> I have made adjustments to the level and added extra prefabs 
+> I have made adjustments to the level and added extra prefabs, now the product items along with the textures need to be placed throughout the game's current level
 
 3. **Alex** 
 
@@ -95,6 +95,6 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 4. **Rohit** 
 
-> Rohit has sorted out the shopping list and cashier mechanics 
+> Rohit has sorted out the shopping list and cashier mechanics and still needs to work on the mechanics of the game's End Screen
 
 ***
