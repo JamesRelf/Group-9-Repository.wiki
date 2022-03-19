@@ -114,34 +114,34 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 * Scrum Master: Alexandra Mazumel
 
 ***
-Tasks set for the Sprint (Sprint Backlog):
+*Tasks set for the Sprint (Sprint Backlog):
 
-1. UI Design – Benjamin Nwagwu
+*1. UI Design – Benjamin Nwagwu
 
-2. Budget System and Menu System – Rohit Shake
+*2. Budget System and Menu System – Rohit Shake
 
-3. Inventory System and AI – James Relf
+*3. Inventory System and AI – James Relf
 
-4. Assets and Character models – Alexandra Mazumel
+*4. Assets and Character models – Alexandra Mazumel
 
 ***
-The sprint review was held on 18/02/2022 and attended by James Relf, Rohit Shake, Benjamin Nwagwu, and Alexandra Mazumel. 
+*The sprint review was held on 18/02/2022 and attended by James Relf, Rohit Shake, Benjamin Nwagwu, and Alexandra Mazumel. 
 
-James: Inventory and basic AI created
+*James: Inventory and basic AI created
 
-Rohit: Budget system and timer created, shopping list done but needs minor adjustments
+*Rohit: Budget system and timer created, shopping list done but needs minor adjustments
 
-Ben: Half of the UI design ready
+*Ben: Half of the UI design ready
 
-Alex: Characters modelled but need rigging and textures, assets almost done but missing textures
+*Alex: Characters modelled but need rigging and textures, assets almost done but missing textures
 
 
-The sprint review was held on 25/02/2022 and attended by James Relf, Rohit Shake, Benjamin Nwagwu, and Alexandra Mazumel.
+*The sprint review was held on 25/02/2022 and attended by James Relf, Rohit Shake, Benjamin Nwagwu, and Alexandra Mazumel.
 
-Rohit: cashier and end screen added
-James: AI implementation, refine inventory, add product info using items in inventory
-Ben: widen building level, add prefabs, increase height of door frames
-Alex: add textures
+*Rohit: cashier and end screen added
+*James: AI implementation, refine inventory, add product info using items in inventory
+*Ben: widen building level, add prefabs, increase height of door frames
+*Alex: add textures
 
 ***
 
