@@ -1,11 +1,10 @@
 # Term 2 Minutes
 
-## Minutes
+## Minutes 1
 Date: 25/03/2022
 
-Group members present:
+Group members present: James, Alex, Rohit, Ben
 
-James, Alex, Rohit, Ben
 ### Tasks:
 * Complete presentation
 * Review user feedback
