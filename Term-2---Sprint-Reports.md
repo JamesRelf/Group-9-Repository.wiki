@@ -196,3 +196,4 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 > Rohit has sorted out the shopping list and cashier mechanics and still needs to work on the mechanics of the game's End Screen
 
 ***
+
