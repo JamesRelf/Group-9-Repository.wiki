@@ -5,11 +5,14 @@ Date: 25/03/2022
 
 Group members present: James, Alex, Rohit, Ben
 
-### Tasks:
+Tasks:
+
 * Complete presentation
 * Review user feedback
 * Finalise GitHub
 * Bug fixing (game)
-### Notes
+
+Notes
+
 * All tasks completed.
 
