@@ -14,5 +14,8 @@ Tasks:
 
 Notes
 
-* All tasks completed.
+* Presentation completed.
+* User feedback reviewed and solutions implemented
+* GitHub finalised
+* All bugs identified in user feedback identified and fixed.
 
